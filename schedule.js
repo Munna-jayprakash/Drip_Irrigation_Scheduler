@@ -6,8 +6,10 @@ const log = (msg) => {
 const getMins = (rain, temp, skips) => {
   if (rain >= 10) return 0;
   let m = rain >= 2 ? 10 : (temp > 35 ? 25 : 20);
-  return skips >= 2 ? m + 5 : m;
+  if (skips >= 2) m += 5;
+  return m;
 };
+
 // Task 3: Validate positive daily water limit using do...while
 let limit;
 do {
@@ -41,7 +43,7 @@ const runSchedule = (label, rainArr, tempArr) => {
   log(`Total: ${totalMins} min | ${(totalMins * 1.5).toFixed(1)} Litres`);
   return totalMins;
 };
-// Automated Test Cases (Runs & Verifies Once)
+// Automated Test Cases
 const assert = (name, actual, expected) =>
   log(`${name}: ${actual === expected ? "PASS " : "FAIL "} (Got ${actual} min)`);
 

@@ -26,14 +26,6 @@
 | After $\ge 2$ consecutive skipped days | `+5 min` recovery bonus on next watering day |
 | Flow Rate | `1.5 litres / minute` (capped by daily water limit) |
 
----
-
-## Screenshot
-
-
-![Irrigation Schedule & Test-Case Output](./screenshot.png)
-
----
 
 ## Project Structure
 ```text
@@ -41,3 +33,12 @@
 ├── schedule.js      # Core irrigation logic, loops, arrow functions, and test assertions
 ├── screenshot.png   # Output screenshot of generated schedules and passed test cases
 └── README.md        # Project documentation and analytical answers
+
+How to Run
+Clone or download this repository.
+
+Open index.html in any modern web browser (Chrome, Safari, Edge).
+
+Enter a valid positive number when prompted for the daily water limit in litres.
+
+View the generated 7-day schedule and automated test-case results directly on the screen (or in the browser Developer Console).
